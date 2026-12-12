@@ -1,0 +1,21 @@
+{
+  "actorSpecification": 1,
+  "name": "rss-atom-markdown-monitor",
+  "title": "RSS, Atom & News Feed Monitor + Article Extractor",
+  "description": "Monitor multiple RSS 2.0 and Atom feeds in parallel with rolling hoursBack date window, include/exclude keyword filters, podcast enclosure links, and optional clean article text extraction.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "js-start"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "defaultRunOptions": {
+    "build": "latest",
+    "timeoutSecs": 300,
+    "memoryMbytes": 256
+  },
+  "dockerfile": "../Dockerfile"
+}

@@ -1,0 +1,61 @@
+{
+  "title": "RSS & Atom Feed Monitor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "feedUrls": {
+      "title": "RSS / Atom Feed URLs",
+      "type": "array",
+      "description": "List of RSS 2.0 or Atom feed URLs to monitor.",
+      "editor": "stringList",
+      "prefill": [
+        "https://hnrss.org/frontpage"
+      ]
+    },
+    "hoursBack": {
+      "title": "Published Within Last N Hours",
+      "type": "integer",
+      "description": "Rolling time window in hours (ideal for hourly/daily Apify Schedules and n8n/AI pipelines).",
+      "default": 48,
+      "minimum": 1,
+      "maximum": 720
+    },
+    "includeKeywords": {
+      "title": "Include Keywords (optional)",
+      "type": "array",
+      "description": "If provided, only items matching at least one keyword in title or summary are returned.",
+      "editor": "stringList",
+      "prefill": []
+    },
+    "excludeKeywords": {
+      "title": "Exclude Keywords (optional)",
+      "type": "array",
+      "description": "Exclude items containing any of these keywords.",
+      "editor": "stringList",
+      "prefill": []
+    },
+    "extractArticleText": {
+      "title": "Extract Clean Full Article Text",
+      "type": "boolean",
+      "description": "When enabled, fetches each matching item link and extracts clean main article text (add-on event).",
+      "default": false
+    },
+    "maxItemsPerFeed": {
+      "title": "Max Items Per Feed",
+      "type": "integer",
+      "description": "Maximum number of matching items to return per feed.",
+      "default": 50,
+      "minimum": 1,
+      "maximum": 500
+    },
+    "maxConcurrency": {
+      "title": "Max Concurrency",
+      "type": "integer",
+      "description": "Number of feeds/articles processed in parallel.",
+      "default": 5,
+      "minimum": 1,
+      "maximum": 20
+    }
+  },
+  "required": ["feedUrls"]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "rss-atom-markdown-monitor",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "High-volume RSS 2.0 & Atom feed monitor with keyword filtering, rolling hoursBack window, podcast enclosure extraction & optional clean article text.",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node test/run-tests.js"
+  },
+  "dependencies": {
+    "apify": "^3.2.6",
+    "cheerio": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "MIT"
+}

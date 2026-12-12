@@ -1,0 +1,30 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Feed Monitor Overview",
+      "transformation": {
+        "fields": [
+          "publishedAt",
+          "feedTitle",
+          "title",
+          "author",
+          "categories",
+          "link"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "publishedAt": { "label": "Published", "format": "text" },
+          "feedTitle": { "label": "Feed", "format": "text" },
+          "title": { "label": "Title", "format": "text" },
+          "author": { "label": "Author", "format": "text" },
+          "categories": { "label": "Tags", "format": "array" },
+          "link": { "label": "Link", "format": "link" }
+        }
+      }
+    }
+  }
+}

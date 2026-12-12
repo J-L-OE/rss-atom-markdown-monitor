@@ -1,0 +1,12 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "RSS & Atom Feed Monitor Output",
+  "properties": {
+    "items": {
+      "type": "string",
+      "title": "Normalized Feed Items",
+      "description": "Structured RSS/Atom feed items with optional clean article text.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    }
+  }
+}
